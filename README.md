@@ -12,14 +12,14 @@ It now includes a higher-efficiency WebP upload pipeline powered by `@jsquash/we
 Pocket publishing for Hugo across desktop, tablet, and phone.
 
 - GitHub repo: [https://github.com/h2dcc/pocket-hugo](https://github.com/h2dcc/pocket-hugo)
-- Production landing: [https://leftn.com](https://leftn.com)
-- Production app entry: [https://leftn.com/app](https://leftn.com/app)
+- Production landing: [https://pockethugo.lawtee.com](https://pockethugo.lawtee.com)
+- Production app entry: [https://pockethugo.lawtee.com/app](https://pockethugo.lawtee.com/app)
 - Demo (Vercel): [https://pockethugo.lawtee.com](https://pockethugo.lawtee.com)
-- Demo (Cloudflare Workers): [https://pocket-hugo.rpwi.workers.dev](https://pocket-hugo.rpwi.workers.dev)
+- Demo (Cloudflare Workers): [https://pocket-hugo.lawtee.com](https://pocket-hugo.lawtee.com)
 
 Recommended public entry:
 
-- Prefer `https://leftn.com` and `https://leftn.com/app` when sharing or using the hosted app.
+- Prefer `https://pockethugo.lawtee.com` and `https://pockethugo.lawtee.com/app` when sharing or using the hosted app.
 - That domain is bound to the Cloudflare Workers deployment and uses stricter SSL handling, which is the preferred public endpoint for reducing avoidable transport-layer risk.
 - Project author: [Lawtee](https://lawtee.com)
 
@@ -274,14 +274,14 @@ GITHUB_CLIENT_SECRET=your-vercel-oauth-client-secret
 ### Cloudflare Workers example
 
 ```env
-APP_URL=https://leftn.com
+APP_URL=https://pockethugo.lawtee.com
 APP_SESSION_SECRET=replace-with-a-long-random-secret
 GITHUB_CLIENT_ID=your-workers-oauth-client-id
 GITHUB_CLIENT_SECRET=your-workers-oauth-client-secret
-LANDING_PAGE_HOSTS=leftn.com,www.leftn.com
+LANDING_PAGE_HOSTS=pockethugo.lawtee.com
 ```
 
-For production use, `leftn.com` is the recommended public domain because it is the Workers-bound entry with stricter SSL handling enabled.
+For production use, `pockethugo.lawtee.com` is the recommended public domain because it is the Workers-bound entry with stricter SSL handling enabled.
 
 ### Landing page behavior
 

@@ -9,7 +9,7 @@ import ThemeSiteFooter from '@/components/theme-site/ThemeSiteFooter'
 import ThemeToggle from '@/components/theme/ThemeToggle'
 import { useLanguage } from '@/lib/use-language'
 
-const themeDemoUrl = 'https://theme.leftn.com'
+const themeDemoUrl = 'https://theme.lawtee.com'
 const themeRepoUrl = 'https://github.com/h2dcc/pocket-hugo-theme'
 
 type ThemeGuideLink = {
@@ -321,7 +321,7 @@ export default function PocketHugoThemeGuide() {
                       {section.links.map((link) => (
                         <a key={link.href} href={link.href} target="_blank" rel="noreferrer" style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'space-between', gap: 12, padding: '12px 14px', borderRadius: 14, border: '1px solid var(--border)', background: 'var(--card-muted)', color: 'var(--foreground)', textDecoration: 'none', fontSize: 14.5, fontWeight: 700 }}>
                           <span>{link.label}</span>
-                          <span style={{ color: 'var(--muted)', fontWeight: 600 }}>theme.leftn.com</span>
+                          <span style={{ color: 'var(--muted)', fontWeight: 600 }}>theme.lawtee.com</span>
                         </a>
                       ))}
                     </div>

@@ -7,7 +7,7 @@ import ThemeSiteFooter from '@/components/theme-site/ThemeSiteFooter'
 import ThemeToggle from '@/components/theme/ThemeToggle'
 import { useLanguage } from '@/lib/use-language'
 
-const themeDemoUrl = 'https://theme.leftn.com'
+const themeDemoUrl = 'https://theme.lawtee.com'
 
 const sellingPoints = [
   {

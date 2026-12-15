@@ -5,7 +5,7 @@ import MarketingLanding from '@/components/home/MarketingLanding'
 import { isLocalRepoMode } from '@/lib/local-repo'
 
 function getLandingHosts() {
-  const defaultHosts = ['leftn.com', 'www.leftn.com']
+  const defaultHosts = ['pockethugo.lawtee.com']
 
   if (process.env.NODE_ENV !== 'production') {
     defaultHosts.push('localhost', '127.0.0.1')

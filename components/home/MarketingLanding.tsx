@@ -9,7 +9,7 @@ import LandingFooter from '@/components/layout/LandingFooter'
 import { useLanguage } from '@/lib/use-language'
 
 const githubRepoUrl = 'https://github.com/h2dcc/pocket-hugo'
-const themeDemoUrl = 'https://theme.leftn.com'
+const themeDemoUrl = 'https://theme.lawtee.com'
 const themeIntroUrl = '/pocket-hugo-theme'
 
 const structureModes = [

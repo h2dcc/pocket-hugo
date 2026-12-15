@@ -105,8 +105,8 @@ const guideSections: { en: GuideSection[]; zh: GuideSection[] } = {
     {
       title: 'Where to Start',
       body: [
-        'Open the landing page at `https://leftn.com`, then enter the app from `https://leftn.com/app`.',
-        'That `leftn.com` entry is also the recommended public domain because it is bound to the Workers deployment and uses stricter SSL handling.',
+        'Open the landing page at `https://pockethugo.lawtee.com`, then enter the app from `https://pockethugo.lawtee.com/app`.',
+        'That `pockethugo.lawtee.com` entry is also the recommended public domain because it is bound to the Workers deployment and uses stricter SSL handling.',
         'After signing in with GitHub, configure your repository, posts path, page editor path, and publishing preferences on the home screen.',
       ],
       images: ['where-to-start.webp'],
@@ -240,7 +240,7 @@ const guideSections: { en: GuideSection[]; zh: GuideSection[] } = {
     {
       title: '从哪里开始',
       body: [
-        '先访问 `https://leftn.com`，再从 `https://leftn.com/app` 进入应用。',
+        '先访问 `https://pockethugo.lawtee.com`，再从 `https://pockethugo.lawtee.com/app` 进入应用。',
         '登录 GitHub 后，在首页完成仓库、文章目录、页面编辑路径和发布偏好配置，就可以开始使用。',
       ],
       images: ['where-to-start.webp'],

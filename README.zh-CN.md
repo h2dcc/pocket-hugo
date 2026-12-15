@@ -11,10 +11,10 @@ PocketHugo 是一个浏览器优先的 GitHub Markdown 发布工具，核心围�
 Pocket publishing for Hugo across desktop, tablet, and phone.
 
 - GitHub 仓库：[https://github.com/h2dcc/pocket-hugo](https://github.com/h2dcc/pocket-hugo)
-- 主域名介绍页：[https://leftn.com](https://leftn.com)
-- 应用入口：[https://leftn.com/app](https://leftn.com/app)
+- 主域名介绍页：[https://pockethugo.lawtee.com](https://pockethugo.lawtee.com)
+- 应用入口：[https://pockethugo.lawtee.com/app](https://pockethugo.lawtee.com/app)
 - 演示地址（Vercel）：[https://pockethugo.lawtee.com](https://pockethugo.lawtee.com)
-- 演示地址（Cloudflare Workers）：[https://pocket-hugo.rpwi.workers.dev](https://pocket-hugo.rpwi.workers.dev)
+- 演示地址（Cloudflare Workers）：[https://pocket-hugo.lawtee.com](https://pocket-hugo.lawtee.com)
 
 ## 当前支持的内容结构
 
@@ -256,11 +256,11 @@ GITHUB_CLIENT_SECRET=your-vercel-oauth-client-secret
 ### Cloudflare Workers 示例
 
 ```env
-APP_URL=https://leftn.com
+APP_URL=https://pockethugo.lawtee.com
 APP_SESSION_SECRET=replace-with-a-long-random-secret
 GITHUB_CLIENT_ID=your-workers-oauth-client-id
 GITHUB_CLIENT_SECRET=your-workers-oauth-client-secret
-LANDING_PAGE_HOSTS=leftn.com,www.leftn.com
+LANDING_PAGE_HOSTS=pockethugo.lawtee.com
 ```
 
 ### 首页介绍页逻辑
